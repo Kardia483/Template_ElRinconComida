@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El Rincón Chileno — Sabor de raíces</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR — Flexbox obligatorio -->
+  <nav class="navbar" role="navigation" aria-label="Navegación principal">
+    <a href="#inicio" class="navbar__logo">El Rincón <span>Chileno</span></a>
+    <ul class="navbar__links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#platos">Menú</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#reservas">Reservas</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="inicio" aria-label="Inicio">
+    <div class="hero__bg" role="img" aria-label="Fotografía del restaurante"></div>
+    <div class="hero__content">
+      <span class="hero__badge">🇨🇱 Cocina Tradicional Chilena</span>
+      <h1 class="hero__title">
+        El Rincón<br /><em>Chileno</em>
+      </h1>
+      <p class="hero__slogan">Sabor de raíces, calidez de hogar. Donde cada plato cuenta una historia.</p>
+      <a href="#reservas" class="hero__cta">Reserva tu mesa</a>
+    </div>
+  </section>
+
+  <!-- PLATOS DESTACADOS — Grid obligatorio -->
+  <section id="platos" aria-label="Platos destacados">
+    <header class="section__header">
+      <span class="section__label">Lo mejor de la carta</span>
+      <h2 class="section__title">Platos Destacados</h2>
+      <div class="section__divider"></div>
+    </header>
+
+    <div class="platos__grid">
+
+      <article class="card">
+        <img class="card__img"
+          src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=600&q=80"
+          alt="Cazuela de vacuno" loading="lazy" />
+        <div class="card__body">
+          <span class="card__tag">Plato de Fondo</span>
+          <h3 class="card__title">Cazuela de Vacuno</h3>
+          <p class="card__desc">Caldo dorado con papas, choclo, zapallo y trozo de vacuno sellado al fuego lento. La receta de la abuela.</p>
+          <span class="card__price">$7.900</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card__img"
+          src="https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?w=600&q=80"
+          alt="Empanadas de pino" loading="lazy" />
+        <div class="card__body">
+          <span class="card__tag">Entrada</span>
+          <h3 class="card__title">Empanadas de Pino</h3>
+          <p class="card__desc">Masa crujiente rellena con pino de carne, cebolla caramelizada, aceituna y huevo duro. Horneadas al momento.</p>
+          <span class="card__price">$3.200 c/u</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card__img"
+          src="https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=600&q=80"
+          alt="Pastel de choclo" loading="lazy" />
+        <div class="card__body">
+          <span class="card__tag">Plato de Fondo</span>
+          <h3 class="card__title">Pastel de Choclo</h3>
+          <p class="card__desc">Costra de choclo molido sobre pino tradicional, pollo, aceitunas y pasas. Gratinado en pirex individual.</p>
+          <span class="card__price">$8.500</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card__img"
+          src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=600&q=80"
+          alt="Leche asada" loading="lazy" />
+        <div class="card__body">
+          <span class="card__tag">Postre</span>
+          <h3 class="card__title">Leche Asada</h3>
+          <p class="card__desc">Postre cremoso al horno con caramelo artesanal. La versión chilena del flan, suave y con sabor a infancia.</p>
+          <span class="card__price">$2.900</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section id="nosotros" aria-label="Sobre nosotros">
+    <div class="nosotros__inner">
+      <header class="section__header">
+        <span class="section__label">Nuestra historia</span>
+        <h2 class="section__title">Un pedazo de Chile en tu mesa</h2>
+        <div class="section__divider"></div>
+      </header>
+      <p class="nosotros__text">
+        Desde 2008, El Rincón Chileno es un espacio donde la gastronomía tradicional chilena
+        se prepara con ingredientes frescos de temporada y recetas que pasan de generación en generación.
+        Somos familia, somos sabor, somos historia.
+      </p>
+      <div class="nosotros__stats">
+        <div class="stat">
+          <span class="stat__num">17+</span>
+          <span class="stat__label">Años de historia</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">40+</span>
+          <span class="stat__label">Platos en carta</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">5⭐</span>
+          <span class="stat__label">Valoración promedio</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVAS / CONTACTO -->
+  <section id="reservas" aria-label="Formulario de reservas">
+    <div class="reservas__inner">
+      <header class="section__header">
+        <span class="section__label">Nos vemos pronto</span>
+        <h2 class="section__title">Reserva tu mesa</h2>
+        <div class="section__divider"></div>
+      </header>
+
+      <div class="form">
+        <form action="#" method="post" novalidate>
+
+          <div class="form__row">
+            <div class="form__group">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" id="nombre" name="nombre"
+                placeholder="Ej: María González" required autocomplete="name" />
+            </div>
+            <div class="form__group">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email"
+                placeholder="tu@correo.cl" required autocomplete="email" />
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="form__group">
+              <label for="fecha">Fecha</label>
+              <input type="date" id="fecha" name="fecha" required />
+            </div>
+            <div class="form__group">
+              <label for="personas">N.º de personas</label>
+              <select id="personas" name="personas" required>
+                <option value="" disabled selected>Selecciona</option>
+                <option value="1">1 persona</option>
+                <option value="2">2 personas</option>
+                <option value="3">3 personas</option>
+                <option value="4">4 personas</option>
+                <option value="5">5 o más</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form__group full">
+            <label for="mensaje">Comentario u ocasión especial</label>
+            <textarea id="mensaje" name="mensaje"
+              placeholder="Ej: cumpleaños, alergias, preferencia de ubicación..."></textarea>
+          </div>
+
+          <button type="submit" class="btn">Confirmar reserva</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <div class="footer__grid">
+
+      <div class="footer__col">
+        <p class="footer__brand-name">El Rincón Chileno</p>
+        <p class="footer__tagline">Sabor de raíces, calidez de hogar.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Horarios</h4>
+        <ul>
+          <li><a href="#">Lun – Vie: 12:00 – 22:00</a></li>
+          <li><a href="#">Sáb: 12:00 – 23:00</a></li>
+          <li><a href="#">Dom: 12:00 – 20:00</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contacto</h4>
+        <p>📍 Av. Providencia 1234, Santiago</p>
+        <p>📞 +56 2 2345 6789</p>
+        <p>✉️ hola@rinconchileno.cl</p>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2025 El Rincón Chileno — Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
